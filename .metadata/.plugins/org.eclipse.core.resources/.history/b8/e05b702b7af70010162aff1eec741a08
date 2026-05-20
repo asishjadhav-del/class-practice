@@ -1,0 +1,5 @@
+package com.tka.jan20;
+
+public class AgeTooSmallExceptionm {
+
+}

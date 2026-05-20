@@ -1,0 +1,19 @@
+package com.tka.jan22;
+
+import com.tka.jan20.Test;
+
+public class Client extends Test {
+	public static void main(String[] args) {
+		
+		//public-Acess in same Package or different package
+		//private-Acees Within Same Class
+		//Protected-Acess In Same Package Out Of Package Bunt Need Child Class
+		//Default-Within only Same Package
+		Test t1= new Test();
+		t1.Name;
+//		String name = t1.Name; //first get then stroe and then we can it for other operations
+//		System.out.println(name);
+		
+	}
+
+}

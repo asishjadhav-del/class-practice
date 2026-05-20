@@ -1,0 +1,8 @@
+package com.tka.jan22;
+
+public class A {
+	public void sound() {
+		System.out.println("Animal Make a sound");
+	}
+
+}

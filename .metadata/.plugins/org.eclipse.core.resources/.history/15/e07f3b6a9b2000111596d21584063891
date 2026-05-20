@@ -1,0 +1,8 @@
+package com.tka.jan22;
+
+public class B {
+	public void meythodB() {
+		System.out.println("My Surname Is Jadhav");
+	}
+
+}

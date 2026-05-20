@@ -1,0 +1,6 @@
+package com.tka.march15;
+
+public class B extends A {
+	int pancard;
+
+}

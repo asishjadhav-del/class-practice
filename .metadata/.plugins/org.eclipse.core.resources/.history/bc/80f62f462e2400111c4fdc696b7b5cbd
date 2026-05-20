@@ -1,0 +1,20 @@
+package com.tka.march21;
+
+public class Test {
+	public static void main(String[] args) {
+      Student M =new Student ();
+      
+      M.setID(101);
+      M.setName("Ashish Jadhav");
+      M.setRollNo(20);
+      M.setMarks(120);
+      
+
+      System.out.println("ID:" + M.getID());
+      System.out.println("Name: "+ M.getName());
+      System.out.println("RollNo:" + M.getRollNo());
+      System.out.println("Marks:" + M.getMarks());
+      
+      
+    }
+}

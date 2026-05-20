@@ -1,0 +1,11 @@
+package com.tka.march15;
+
+public class Test {
+public static void main (String[]args) {
+	A a =new A();
+	System.out.println(a.a);
+	System.out.println(a.b);
+	a.m1();
+	a.m2();
+}
+}

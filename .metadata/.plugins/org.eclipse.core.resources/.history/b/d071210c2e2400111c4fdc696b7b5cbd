@@ -1,0 +1,28 @@
+package com.tka.march21;
+
+public class Student {
+	private int Runs;
+	private int Wicket ;
+	private int JerseyNo;
+	private String TeamName;
+	private int Matches ;
+	public int getRuns() {
+		return Runs;
+	}
+	public int getWicket() {
+		return Wicket;
+	}
+	public int getJerseyNo() {
+		return JerseyNo;
+	}
+	public String getTeamName() {
+		return TeamName;
+	}
+	public int getMatches() {
+		return Matches;
+	}
+	
+	
+	
+	
+}

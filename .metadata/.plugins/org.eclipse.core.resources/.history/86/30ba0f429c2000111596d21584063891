@@ -1,0 +1,38 @@
+package com.tka.jan22;
+
+public class Test {
+public static void main(String[]args) {
+	C obj = new  C();
+	obj.methodA();
+	obj.methodB();
+	obj.methodC();
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	}
+}

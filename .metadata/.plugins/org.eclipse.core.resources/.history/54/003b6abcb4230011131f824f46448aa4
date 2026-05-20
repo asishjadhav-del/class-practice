@@ -1,0 +1,11 @@
+package com.tka.jan22;
+
+public class Test {
+public static void main(String[]args) {
+	A obj = new  A();
+	A a = new A();
+	a.sound();
+		
+	
+	}
+}
